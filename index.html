@@ -1,0 +1,1839 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kuis Seni & Budaya Kelas 4 SD — Kerajaan Nanas</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Fredoka', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif']
+          },
+          colors: {
+            pineapple: {
+              50: '#fffbeb',
+              100: '#fef3c7',
+              200: '#fde68a',
+              300: '#fcd34d',
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706',
+              700: '#b45309'
+            },
+            jungle: {
+              50: '#ecfdf5',
+              100: '#d1fae5',
+              500: '#10b981',
+              600: '#059669',
+              700: '#047857',
+              800: '#065f46',
+              900: '#064e3b'
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Latar belakang tropis Kerajaan Nanas */
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background:
+        radial-gradient(circle at 12% 10%, rgba(254, 240, 138, 0.75) 0%, transparent 36%),
+        radial-gradient(circle at 88% 14%, rgba(167, 243, 208, 0.7) 0%, transparent 40%),
+        linear-gradient(165deg, #fffbeb 0%, #fef9c3 42%, #ecfdf5 100%);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .font-display {
+      font-family: 'Fredoka', sans-serif;
+    }
+
+    /* Pola permata nanas halus di latar */
+    .pineapple-grid {
+      background-image: radial-gradient(rgba(217, 119, 6, 0.08) 1.5px, transparent 1.5px);
+      background-size: 24px 24px;
+    }
+
+    /* Animasi mengambang lembut untuk mahkota & permata nanas */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(-2deg); }
+      50% { transform: translateY(-7px) rotate(2deg); }
+    }
+
+    @keyframes pulseGem {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.08); }
+    }
+
+    @keyframes popIn {
+      0% { opacity: 0; transform: translateY(10px) scale(0.98); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .animate-float-slow {
+      animation: floatSlow 3.6s ease-in-out infinite;
+    }
+
+    .animate-pulse-gem {
+      animation: pulseGem 2s ease-in-out infinite;
+    }
+
+    .animate-pop-in {
+      animation: popIn 0.28s ease-out forwards;
+    }
+
+    /* Kustom scrollbar navigator soal */
+    .nav-scroll::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    .nav-scroll::-webkit-scrollbar-track {
+      background: #fef3c7;
+      border-radius: 9999px;
+    }
+    .nav-scroll::-webkit-scrollbar-thumb {
+      background: #f59e0b;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="pineapple-grid text-slate-800 antialiased selection:bg-amber-300 selection:text-amber-950">
+  <!-- Dekorasi daun tropis & permata nanas di sudut layar -->
+  <div class="pointer-events-none fixed inset-0 overflow-hidden z-0" aria-hidden="true">
+    <div class="hidden md:flex items-center justify-center w-24 h-24 rounded-full bg-amber-300/30 blur-xl absolute -top-4 -left-4"></div>
+    <div class="hidden md:flex items-center justify-center w-32 h-32 rounded-full bg-emerald-400/25 blur-2xl absolute top-24 -right-8"></div>
+    <div class="hidden lg:block text-5xl opacity-20 select-none absolute bottom-8 left-6 animate-float-slow">🌿</div>
+    <div class="hidden lg:block text-5xl opacity-20 select-none absolute bottom-10 right-8 animate-float-slow" style="animation-delay: 1.2s;">👑</div>
+  </div>
+
+  <!-- Wadah Utama Aplikasi -->
+  <div class="relative z-10 max-w-6xl mx-auto px-3 sm:px-6 py-4 sm:py-7">
+    <!-- Header Kerajaan Nanas -->
+    <header class="bg-white/90 backdrop-blur-md border-2 border-amber-300/80 rounded-3xl shadow-lg shadow-amber-900/5 p-4 sm:p-6 mb-5 sm:mb-6">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+        <!-- Identitas Kerajaan & Petualangan -->
+        <div class="flex items-start sm:items-center gap-3.5 sm:gap-4">
+          <div class="shrink-0 w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-gradient-to-br from-amber-300 via-amber-400 to-amber-600 border-2 border-amber-200 shadow-md flex items-center justify-center text-3xl sm:text-4xl animate-float-slow">
+            🍍
+          </div>
+          <div>
+            <div class="inline-flex flex-wrap items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 border border-emerald-300 mb-1">
+              <span>👑 Misi Penjaga Mahkota Nanas</span>
+              <span>•</span>
+              <span>Seni &amp; Budaya Kelas 4 SD</span>
+            </div>
+            <h1 class="font-display text-2xl sm:text-3xl font-bold text-amber-950 tracking-tight leading-tight">
+              Kerajaan Nanas — Ujian 60 Soal
+            </h1>
+            <p class="text-xs sm:text-sm text-slate-600 mt-0.5">
+              Kumpulkan <span class="font-bold text-amber-700">Permata Nanas Emas</span> dengan menjawab soal Seni Rupa, Musik, Tari, dan Teater!
+            </p>
+          </div>
+        </div>
+
+        <!-- Panel Skor / Permata Nanas & Aksi Cepat -->
+        <div class="flex flex-wrap items-center justify-between sm:justify-end gap-2.5 sm:gap-3 pt-2 lg:pt-0 border-t lg:border-t-0 border-amber-100">
+          <div class="flex items-center gap-2 bg-amber-50 border-2 border-amber-300 rounded-2xl px-3.5 py-2 shadow-sm">
+            <span class="text-2xl animate-pulse-gem" aria-hidden="true">💎</span>
+            <div>
+              <div class="text-[11px] font-bold uppercase tracking-wider text-amber-700">Permata Nanas</div>
+              <div id="header-gems" class="font-display text-lg sm:text-xl font-bold text-amber-900 leading-none">0 Poin</div>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2 bg-emerald-50 border-2 border-emerald-300 rounded-2xl px-3.5 py-2 shadow-sm">
+            <span class="text-xl" aria-hidden="true">✅</span>
+            <div>
+              <div class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">Terjawab Benar</div>
+              <div id="header-correct" class="font-display text-lg sm:text-xl font-bold text-emerald-900 leading-none">0 / 60</div>
+            </div>
+          </div>
+
+          <button
+            id="btn-reshuffle-top"
+            type="button"
+            onclick="reshuffleQuiz(true)"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-2xl bg-gradient-to-b from-amber-400 to-amber-500 hover:from-amber-500 hover:to-amber-600 active:scale-[0.98] text-amber-950 font-bold text-xs sm:text-sm shadow-md border border-amber-300 transition cursor-pointer"
+            title="Acak ulang urutan soal dan pilihan ganda A, B, C, D"
+          >
+            <span>🔀</span>
+            <span>Acak Ulang Soal &amp; Opsi</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Filter Bidang Seni & Mode Ujian -->
+      <div class="mt-4 pt-4 border-t border-amber-100 flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-1.5 sm:gap-2" role="group" aria-label="Filter Bidang Seni">
+          <button type="button" data-filter="ALL" onclick="setCategoryFilter('ALL')" class="filter-btn px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer bg-amber-900 text-amber-50 shadow-sm">
+            👑 Semua (60 Soal)
+          </button>
+          <button type="button" data-filter="Seni Rupa" onclick="setCategoryFilter('Seni Rupa')" class="filter-btn px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer bg-amber-100 hover:bg-amber-200 text-amber-900">
+            🎨 Seni Rupa (15)
+          </button>
+          <button type="button" data-filter="Seni Musik" onclick="setCategoryFilter('Seni Musik')" class="filter-btn px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer bg-amber-100 hover:bg-amber-200 text-amber-900">
+            🎵 Seni Musik (15)
+          </button>
+          <button type="button" data-filter="Seni Tari" onclick="setCategoryFilter('Seni Tari')" class="filter-btn px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer bg-amber-100 hover:bg-amber-200 text-amber-900">
+            💃 Seni Tari (15)
+          </button>
+          <button type="button" data-filter="Seni Teater" onclick="setCategoryFilter('Seni Teater')" class="filter-btn px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer bg-amber-100 hover:bg-amber-200 text-amber-900">
+            🎭 Seni Teater (15)
+          </button>
+        </div>
+
+        <div class="flex items-center gap-2 text-xs text-slate-600 bg-amber-50/90 px-3 py-1.5 rounded-xl border border-amber-200/80">
+          <span>✨</span>
+          <span>Opsi A–D diacak otomatis (anti pola jawaban A terus!)</span>
+        </div>
+      </div>
+
+      <!-- Bilah Progres Petualangan -->
+      <div class="mt-4">
+        <div class="flex items-center justify-between text-xs sm:text-sm font-semibold text-slate-700 mb-1.5">
+          <span id="progress-label">Progres Misi Kerajaan Nanas: 0 dari 60 soal dijawab</span>
+          <span id="progress-percent" class="font-bold text-emerald-700">0%</span>
+        </div>
+        <div class="w-full h-3.5 bg-amber-100 rounded-full overflow-hidden border border-amber-300/80 p-0.5">
+          <div id="progress-bar" class="h-full rounded-full bg-gradient-to-r from-emerald-500 via-lime-500 to-amber-400 transition-all duration-300" style="width: 0%;"></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Banner Cerita Singkat Kerajaan Nanas -->
+    <section class="bg-gradient-to-r from-emerald-800 via-emerald-700 to-teal-800 text-white rounded-3xl p-4 sm:p-5 mb-5 sm:mb-6 shadow-md border border-emerald-500/40 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+      <div class="flex items-start sm:items-center gap-3">
+        <span class="text-2xl sm:text-3xl shrink-0">🏰</span>
+        <div class="text-xs sm:text-sm leading-relaxed">
+          <span class="font-bold text-amber-300">Kisah Penjaga Mahkota:</span>
+          Di tengah lembah subur <span class="font-semibold underline decoration-amber-400">Kerajaan Nanas</span>, Mahkota Emas Sang Raja Nanas memancarkan cahaya seni dan budaya. Jawab setiap tantangan dengan teliti untuk mengumpulkan Permata Nanas dan membuka 4 Gerbang Istana Seni!
+        </div>
+      </div>
+      <button
+        type="button"
+        onclick="openSummaryScreen()"
+        class="shrink-0 px-4 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-amber-950 font-bold text-xs sm:text-sm shadow transition cursor-pointer"
+      >
+        📊 Lihat Rekap Nilai
+      </button>
+    </section>
+
+    <!-- Area Konten Utama: Quiz Card (Kiri/Tengah) + Question Navigator (Kanan) -->
+    <main id="quiz-view" class="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-6 items-start">
+      <!-- Kolom Soal Aktif -->
+      <section class="lg:col-span-8 bg-white/95 backdrop-blur-md border-2 border-amber-300/80 rounded-3xl shadow-lg shadow-amber-900/5 p-4 sm:p-7 animate-pop-in">
+        <!-- Metadata Soal -->
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-4 border-b border-amber-100">
+          <div class="flex flex-wrap items-center gap-2">
+            <span id="q-number-badge" class="inline-flex items-center px-3 py-1 rounded-xl bg-amber-900 text-amber-50 font-display font-bold text-sm">
+              Soal #1
+            </span>
+            <span id="q-category-badge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-xl bg-emerald-100 text-emerald-800 border border-emerald-300 font-bold text-xs sm:text-sm">
+              🎨 Seni Rupa
+            </span>
+            <span id="q-topic-badge" class="inline-flex items-center px-2.5 py-1 rounded-xl bg-amber-50 text-amber-800 border border-amber-200 font-semibold text-xs">
+              Kearifan Lokal Bidang Datar
+            </span>
+          </div>
+          <div id="q-status-pill" class="text-xs font-bold px-2.5 py-1 rounded-full bg-slate-100 text-slate-600">
+            Belum Dijawab
+          </div>
+        </div>
+
+        <!-- Teks Pertanyaan -->
+        <div class="mb-5">
+          <h2 id="q-text" class="text-base sm:text-xl font-bold text-slate-900 leading-relaxed">
+            Memuat soal Kerajaan Nanas...
+          </h2>
+        </div>
+
+        <!-- Daftar Pilihan Ganda A, B, C, D -->
+        <div id="options-container" class="space-y-3" role="radiogroup" aria-label="Pilihan Jawaban">
+          <!-- Diisi otomatis oleh JavaScript -->
+        </div>
+
+        <!-- Kotak Umpan Balik Visual & Penjelasan Edukatif -->
+        <div id="feedback-box" class="hidden mt-5 rounded-2xl p-4 sm:p-5 border-2 transition-all">
+          <div class="flex items-start gap-3">
+            <span id="feedback-icon" class="text-2xl sm:text-3xl shrink-0 mt-0.5">🌟</span>
+            <div class="flex-1">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                <h3 id="feedback-title" class="font-display text-base sm:text-lg font-bold">Judul Umpan Balik</h3>
+                <span id="feedback-points" class="text-xs font-extrabold px-2.5 py-0.5 rounded-full"></span>
+              </div>
+              <p id="feedback-explanation" class="text-xs sm:text-sm leading-relaxed text-slate-700"></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tombol Navigasi Sebelumnya / Selanjutnya / Selesaikan Ujian -->
+        <div class="mt-6 pt-4 border-t border-amber-100 flex flex-wrap items-center justify-between gap-3">
+          <button
+            id="btn-prev"
+            type="button"
+            onclick="navigateQuestion(-1)"
+            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-amber-100 hover:bg-amber-200 disabled:opacity-40 disabled:pointer-events-none text-amber-950 font-bold text-xs sm:text-sm transition cursor-pointer"
+          >
+            <span>⬅️</span>
+            <span>Soal Sebelumnya</span>
+          </button>
+
+          <div class="flex items-center gap-2.5">
+            <button
+              id="btn-next"
+              type="button"
+              onclick="navigateQuestion(1)"
+              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-2xl bg-gradient-to-b from-emerald-500 to-emerald-600 hover:from-emerald-600 hover:to-emerald-700 text-white font-bold text-xs sm:text-sm shadow-md transition cursor-pointer"
+            >
+              <span>Soal Berikutnya</span>
+              <span>➡️</span>
+            </button>
+
+            <button
+              id="btn-finish"
+              type="button"
+              onclick="openSummaryScreen()"
+              class="inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-gradient-to-b from-amber-400 to-amber-500 hover:from-amber-500 hover:to-amber-600 text-amber-950 font-extrabold text-xs sm:text-sm shadow-md border border-amber-300 transition cursor-pointer"
+            >
+              <span>👑</span>
+              <span>Selesai &amp; Rekap</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Kolom Kanan: Question Navigator & Ringkasan Bidang -->
+      <aside class="lg:col-span-4 space-y-5">
+        <!-- Navigator Lompat Soal -->
+        <div class="bg-white/95 backdrop-blur-md border-2 border-amber-300/80 rounded-3xl shadow-lg shadow-amber-900/5 p-4 sm:p-5">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="font-display text-base sm:text-lg font-bold text-amber-950 flex items-center gap-2">
+              <span>🗺️</span>
+              <span>Peta Lompat Soal</span>
+            </h3>
+            <span id="nav-count-info" class="text-xs font-bold text-amber-700 bg-amber-100 px-2.5 py-1 rounded-full">
+              60 Soal
+            </span>
+          </div>
+
+          <!-- Legenda Warna -->
+          <div class="grid grid-cols-3 gap-1.5 text-[11px] font-semibold mb-3 text-slate-600">
+            <div class="flex items-center gap-1.5 bg-emerald-50 px-2 py-1 rounded-lg border border-emerald-200">
+              <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 shrink-0"></span>
+              <span>Benar</span>
+            </div>
+            <div class="flex items-center gap-1.5 bg-rose-50 px-2 py-1 rounded-lg border border-rose-200">
+              <span class="w-2.5 h-2.5 rounded-full bg-rose-500 shrink-0"></span>
+              <span>Salah</span>
+            </div>
+            <div class="flex items-center gap-1.5 bg-amber-50 px-2 py-1 rounded-lg border border-amber-200">
+              <span class="w-2.5 h-2.5 rounded-full bg-amber-400 shrink-0"></span>
+              <span>Aktif</span>
+            </div>
+          </div>
+
+          <!-- Grid Tombol Nomor Soal -->
+          <div id="question-navigator" class="grid grid-cols-6 sm:grid-cols-10 lg:grid-cols-6 gap-1.5 max-h-64 overflow-y-auto nav-scroll pr-1">
+            <!-- Diisi otomatis oleh JavaScript -->
+          </div>
+        </div>
+
+        <!-- Progres Per Bidang Seni -->
+        <div class="bg-white/95 backdrop-blur-md border-2 border-amber-300/80 rounded-3xl shadow-lg shadow-amber-900/5 p-4 sm:p-5">
+          <h3 class="font-display text-base sm:text-lg font-bold text-amber-950 mb-3 flex items-center gap-2">
+            <span>🍍</span>
+            <span>4 Gerbang Istana Seni</span>
+          </h3>
+          <div id="sidebar-category-stats" class="space-y-2.5 text-xs sm:text-sm">
+            <!-- Diisi otomatis oleh JavaScript -->
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <!-- Layar Rekap Hasil Akhir Ujian -->
+    <section id="summary-view" class="hidden bg-white/95 backdrop-blur-md border-2 border-amber-300 rounded-3xl shadow-xl p-5 sm:p-8 animate-pop-in">
+      <div class="text-center max-w-2xl mx-auto mb-7">
+        <div class="inline-flex items-center justify-center w-20 h-20 rounded-3xl bg-gradient-to-br from-amber-300 via-amber-400 to-amber-600 text-4xl sm:text-5xl shadow-lg mb-3 animate-float-slow">
+          👑
+        </div>
+        <h2 id="summary-rank-title" class="font-display text-2xl sm:text-4xl font-bold text-amber-950">
+          Penjaga Mahkota Nanas!
+        </h2>
+        <p id="summary-rank-desc" class="text-xs sm:text-base text-slate-600 mt-1.5">
+          Berikut adalah hasil perjalanan ujian Seni dan Budaya Kelas 4 SD di Kerajaan Nanas.
+        </p>
+      </div>
+
+      <!-- Kartu Nilai Utama -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-7">
+        <div class="rounded-2xl bg-amber-50 border-2 border-amber-300 p-4 text-center">
+          <div class="text-xs font-bold uppercase tracking-wider text-amber-700">Nilai Akhir Ujian</div>
+          <div id="summary-score" class="font-display text-3xl sm:text-4xl font-bold text-amber-950 mt-1">0</div>
+          <div id="summary-accuracy" class="text-xs font-semibold text-amber-800 mt-0.5">0 dari 60 soal benar</div>
+        </div>
+
+        <div class="rounded-2xl bg-emerald-50 border-2 border-emerald-300 p-4 text-center">
+          <div class="text-xs font-bold uppercase tracking-wider text-emerald-700">Total Permata Nanas</div>
+          <div id="summary-gems" class="font-display text-3xl sm:text-4xl font-bold text-emerald-900 mt-1">💎 0</div>
+          <div class="text-xs font-semibold text-emerald-800 mt-0.5">+20 permata tiap jawaban benar</div>
+        </div>
+
+        <div class="rounded-2xl bg-sky-50 border-2 border-sky-300 p-4 text-center">
+          <div class="text-xs font-bold uppercase tracking-wider text-sky-700">Soal Dijawab</div>
+          <div id="summary-answered" class="font-display text-3xl sm:text-4xl font-bold text-sky-900 mt-1">0 / 60</div>
+          <div class="text-xs font-semibold text-sky-800 mt-0.5">Semua bidang terpantau</div>
+        </div>
+      </div>
+
+      <!-- Rincian Per Bidang Seni -->
+      <div class="mb-7">
+        <h3 class="font-display text-lg sm:text-xl font-bold text-amber-950 mb-3">
+          Rincian Hasil Per Bidang Seni
+        </h3>
+        <div id="summary-breakdown" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+          <!-- Diisi otomatis oleh JavaScript -->
+        </div>
+      </div>
+
+      <!-- Tombol Aksi di Layar Rekap -->
+      <div class="flex flex-wrap items-center justify-center gap-3 pt-4 border-t border-amber-100">
+        <button
+          type="button"
+          onclick="closeSummaryScreen()"
+          class="inline-flex items-center gap-2 px-5 py-3 rounded-2xl bg-amber-100 hover:bg-amber-200 text-amber-950 font-bold text-sm transition cursor-pointer"
+        >
+          <span>📖</span>
+          <span>Kembali Periksa Soal</span>
+        </button>
+
+        <button
+          type="button"
+          onclick="resetEntireExam(true)"
+          class="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-gradient-to-b from-emerald-500 to-emerald-600 hover:from-emerald-600 hover:to-emerald-700 text-white font-extrabold text-sm shadow-md transition cursor-pointer"
+        >
+          <span>🔄</span>
+          <span>Ulangi Ujian &amp; Acak Baru</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Toast Pemberitahuan Ramah (Tanpa alert()) -->
+    <div id="toast-banner" class="fixed bottom-4 right-4 z-50 hidden max-w-sm bg-amber-950 text-amber-50 border-2 border-amber-400 rounded-2xl px-4 py-3 shadow-2xl text-xs sm:text-sm font-semibold items-center gap-2.5">
+      <span id="toast-icon" class="text-lg">🍍</span>
+      <span id="toast-text">Pesan</span>
+    </div>
+  </div>
+
+  <script>
+    /**
+     * Bank Soal Lengkap: 60 Soal Seni dan Budaya Kelas 4 SD
+     * - 15 Soal Seni Rupa (ID 1–15)
+     * - 15 Soal Seni Musik (ID 16–30)
+     * - 15 Soal Seni Tari (ID 31–45)
+     * - 15 Soal Seni Teater (ID 46–60)
+     * Setiap soal memiliki:
+     *   - id, category, topic, question
+     *   - options: array 4 pilihan (indeks 0 adalah jawaban benar sebelum diacak)
+     *   - explanation: penjelasan singkat edukatif untuk siswa Kelas 4 SD
+     */
+    const QUESTION_BANK = [
+      // ==================== SENI RUPA (1 - 15) ====================
+      {
+        id: 1,
+        category: "Seni Rupa",
+        topic: "Kearifan Lokal Bidang Datar",
+        question: "Di Kerajaan Nanas, Ratu Nanas ingin melukis motif kearifan lokal Indonesia di atas kertas gambar datar. Contoh karya yang tepat adalah...",
+        options: [
+          "Menggambar motif Batik Megamendung atau rumah adat di kertas gambar",
+          "Membuat patung singa dari semen di halaman istana",
+          "Menganyam keranjang bambu berbentuk mangkuk 3 dimensi",
+          "Membuat topeng kayu berongga untuk tari daerah"
+        ],
+        explanation: "Kertas gambar adalah bidang datar (2 dimensi). Menggambar motif batik daerah (seperti Megamendung/Parang), wayang, atau rumah adat di atas kertas adalah contoh mengembangkan gagasan kearifan lokal pada bidang datar."
+      },
+      {
+        id: 2,
+        category: "Seni Rupa",
+        topic: "Kearifan Lokal Bidang Datar",
+        question: "Bima ingin menghias papan kayu datar bertema budaya Nusantara. Manakah gagasan yang paling sesuai dengan kearifan lokal pada bidang datar?",
+        options: [
+          "Melukis motif tenun ikat atau ukiran kawung di permukaan papan datar",
+          "Menyusun batu kali menjadi taman air terjun",
+          "Membentuk tanah liat menjadi kendi berleher panjang",
+          "Merangkai sedotan plastik menjadi miniatur menara"
+        ],
+        explanation: "Melukis motif tenun atau batik tradisional pada permukaan papan datar memanfaatkan bidang datar untuk menampilkan gagasan kearifan lokal."
+      },
+      {
+        id: 3,
+        category: "Seni Rupa",
+        topic: "Kearifan Lokal Bidang Datar",
+        question: "Mengapa motif batik parang atau megamendung sering dijadikan ide berkarya seni rupa dua dimensi oleh siswa?",
+        options: [
+          "Karena merupakan warisan budaya lokal yang mudah digambar pada bidang datar seperti kertas atau kain",
+          "Karena motif batik hanya bisa dibuat menggunakan mesin pabrik besar",
+          "Karena motif batik tidak memiliki makna dan bentuk garis",
+          "Karena hanya bisa ditempel menggunakan logam berat"
+        ],
+        explanation: "Motif batik merupakan kearifan lokal yang kaya garis dan lengkungan sehingga sangat pas dikembangkan pada bidang datar seperti kertas gambar atau kain."
+      },
+      {
+        id: 4,
+        category: "Seni Rupa",
+        topic: "Keseimbangan Simetris",
+        question: "Apa yang dimaksud dengan keseimbangan simetris pada sebuah karya seni rupa?",
+        options: [
+          "Susunan unsur di bagian kiri dan kanan (atau atas dan bawah) tampak sama atau saling bercermin",
+          "Susunan warna yang seluruhnya harus hitam putih tanpa gradasi",
+          "Bentuk benda yang selalu miring ke satu sisi agar terlihat jatuh",
+          "Karya yang hanya menggunakan satu titik di tengah kertas"
+        ],
+        explanation: "Keseimbangan simetris terjadi ketika bagian kiri dan kanan (atau atas dan bawah) memiliki bentuk dan susunan yang seimbang atau seperti bayangan cermin."
+      },
+      {
+        id: 5,
+        category: "Seni Rupa",
+        topic: "Keseimbangan Simetris",
+        question: "Dina melipat kertas gambar menjadi dua bagian sama rata lalu menggambar sayap kupu-kupu di sisi kanan dan kiri. Prinsip yang sedang diterapkan Dina adalah...",
+        options: [
+          "Keseimbangan simetris",
+          "Keseimbangan asimetris acak",
+          "Keseimbangan bertumpuk",
+          "Keseimbangan terbalik"
+        ],
+        explanation: "Sayap kupu-kupu di sisi kiri dan kanan yang dibuat seimbang/serupa menunjukkan penerapan keseimbangan simetris."
+      },
+      {
+        id: 6,
+        category: "Seni Rupa",
+        topic: "Keseimbangan Simetris",
+        question: "Sebuah mahkota nanas di gerbang istana memiliki ukiran daun yang sama persis di sebelah kiri dan kanan puncaknya. Hal ini menunjukkan...",
+        options: [
+          "Keseimbangan simetris antara sisi kiri dan kanan",
+          "Ketidakseimbangan warna primer",
+          "Karya tanpa sumbu tengah",
+          "Penggunaan bahan yang tidak seragam"
+        ],
+        explanation: "Susunan yang sama atau saling berpadanan antara sisi kiri dan kanan merupakan ciri utama keseimbangan simetris."
+      },
+      {
+        id: 7,
+        category: "Seni Rupa",
+        topic: "Bahan Alam Karya Seni",
+        question: "Kelompok bahan berikut yang semuanya termasuk bahan alam untuk membuat karya seni adalah...",
+        options: [
+          "Daun kering, biji-bijian, dan kulit kerang",
+          "Spidol permanen, lem tembak, dan plastik mika",
+          "Krayon minyak, penggaris besi, dan cat akrilik",
+          "Gunting kertas, selotip bening, dan pin"
+        ],
+        explanation: "Daun kering, biji-bijian, dan kulit kerang berasal langsung dari alam sehingga tergolong bahan alam untuk berkarya seni."
+      },
+      {
+        id: 8,
+        category: "Seni Rupa",
+        topic: "Bahan Alam Karya Seni",
+        question: "Sari membuat kolase gambar nanas menggunakan biji kacang hijau, kulit jagung kering, dan ranting kecil. Bahan yang dipakai Sari termasuk...",
+        options: [
+          "Bahan alam",
+          "Bahan sintetis pabrik",
+          "Limbah elektronik",
+          "Bahan kimia berbahaya"
+        ],
+        explanation: "Biji kacang hijau, kulit jagung kering, dan ranting kecil adalah bahan alam yang dapat dimanfaatkan untuk membuat karya kolase."
+      },
+      {
+        id: 9,
+        category: "Seni Rupa",
+        topic: "Bahan Alam Karya Seni",
+        question: "Tanah liat yang diolah menjadi gerabah termasuk bahan alam karena...",
+        options: [
+          "Diambil langsung dari alam dan dapat dibentuk sebelum dibakar atau dikeringkan",
+          "Dibuat dari lelehan botol plastik bekas",
+          "Mengandung cat semprot sejak lahir",
+          "Tidak bisa dibentuk dengan tangan"
+        ],
+        explanation: "Tanah liat merupakan bahan alam yang lentur sehingga mudah dibentuk menjadi berbagai karya seni seperti gerabah."
+      },
+      {
+        id: 10,
+        category: "Seni Rupa",
+        topic: "Cara Memilih Bahan Karya",
+        question: "Hal pertama yang sebaiknya diperhatikan saat memilih bahan untuk membuat karya seni adalah...",
+        options: [
+          "Kesesuaian dengan tujuan karya, keamanan, serta kemudahan mendapatkannya",
+          "Harga bahan yang paling mahal agar terlihat mewah",
+          "Bahan yang tajam dan mudah pecah di tangan anak",
+          "Bahan yang berbau menyengat dan cepat membusuk"
+        ],
+        explanation: "Memilih bahan karya seni sebaiknya mempertimbangkan kesesuaian dengan rancangan karya, keamanan bagi pembuatnya, dan ketersediaannya."
+      },
+      {
+        id: 11,
+        category: "Seni Rupa",
+        topic: "Cara Memilih Bahan Karya",
+        question: "Jika kita ingin membuat kolase di kertas tipis agar tidak mudah sobek dan melengkung, cara memilih bahan yang tepat adalah...",
+        options: [
+          "Memilih bahan yang tidak terlalu berat dan menggunakan lem secukupnya",
+          "Menempelkan batu bata besar di tengah kertas tipis",
+          "Menyiramkan banyak air ke atas kertas tipis",
+          "Menggunakan lem yang merusak serat kertas"
+        ],
+        explanation: "Bahan yang ringan dan sesuai kekuatan media membantu karya tetap rapi dan tidak mudah rusak atau sobek."
+      },
+      {
+        id: 12,
+        category: "Seni Rupa",
+        topic: "Menggunakan Alat dengan Tepat dan Aman",
+        question: "Bagaimana sikap yang tepat dan aman saat menggunakan gunting ketika membuat karya seni di kelas?",
+        options: [
+          "Memegang pegangannya dengan benar, mengarahkan ujungnya ke bawah saat berjalan, dan berhati-hati",
+          "Mengayun-ayunkan gunting ke arah teman sambil berlari",
+          "Memotong kabel listrik yang menyala dengan gunting",
+          "Menyimpan gunting terbuka di saku celana"
+        ],
+        explanation: "Menggunakan gunting dengan hati-hati, tidak mengarahkannya ke orang lain, dan membawanya dengan aman mencegah terjadinya luka."
+      },
+      {
+        id: 13,
+        category: "Seni Rupa",
+        topic: "Menggunakan Alat dengan Tepat dan Aman",
+        question: "Jika siswa kelas 4 SD membutuhkan alat tajam seperti cutter saat membuat kerajinan, aturan keselamatan yang benar adalah...",
+        options: [
+          "Menggunakannya dengan hati-hati di bawah bimbingan guru atau orang dewasa",
+          "Memakainya sambil bercanda dan mendorong teman",
+          "Menekan mata pisau sekuat tenaga ke arah jari sendiri",
+          "Membiarkan mata pisau terbuka tergeletak di lantai"
+        ],
+        explanation: "Alat tajam harus digunakan secara hati-hati dan selalu dalam pengawasan guru atau orang dewasa agar aman."
+      },
+      {
+        id: 14,
+        category: "Seni Rupa",
+        topic: "Menggabungkan Lebih dari 2 Unsur Seni",
+        question: "Raka membuat gambar hiasan Kerajaan Nanas dengan memadukan titik-titik hias, garis lengkung, bidang segitiga, dan warna kuning-hijau. Apa hasil dari penggabungan unsur tersebut?",
+        options: [
+          "Karya seni tampak lebih kaya, bervariasi, dan menarik dipandang",
+          "Karya seni menjadi tidak memiliki bentuk sama sekali",
+          "Warna-warna akan saling menghapus hingga hilang",
+          "Gambar tidak boleh diwarnai lagi"
+        ],
+        explanation: "Menggabungkan lebih dari dua unsur seni rupa (seperti titik, garis, bidang, dan warna) membuat karya lebih hidup, bervariasi, dan menarik."
+      },
+      {
+        id: 15,
+        category: "Seni Rupa",
+        topic: "Menggabungkan Lebih dari 2 Unsur Seni",
+        question: "Unsur seni rupa yang tampak ketika kita menarik goresan memanjang dari satu tempat ke tempat lain disebut...",
+        options: [
+          "Garis",
+          "Tempo",
+          "Birama",
+          "Monolog"
+        ],
+        explanation: "Goresan memanjang yang menghubungkan titik-titik disebut garis, salah satu unsur dasar seni rupa selain titik, bidang, dan warna."
+      },
+
+      // ==================== SENI MUSIK (16 - 30) ====================
+      {
+        id: 16,
+        category: "Seni Musik",
+        topic: "Ketukan Pertama pada Birama",
+        question: "Dalam sebuah birama musik, ketukan pertama umumnya dimainkan sebagai...",
+        options: [
+          "Ketukan yang lebih kuat atau keras dibanding ketukan lainnya",
+          "Ketukan yang selalu dihentikan total tanpa bunyi",
+          "Ketukan yang nadanya selalu paling rendah di dunia",
+          "Ketukan yang dimainkan tanpa hitungan"
+        ],
+        explanation: "Pada setiap birama, ketukan pertama (ketukan awal) biasanya diberi tekanan lebih kuat atau keras untuk menandai awal birama."
+      },
+      {
+        id: 17,
+        category: "Seni Musik",
+        topic: "Ketukan Pertama pada Birama",
+        question: "Mengapa ketukan pertama pada birama sering diberi aksen atau tekanan kuat oleh pemain musik?",
+        options: [
+          "Agar batas antarbirama terasa jelas dan membantu menjaga keteraturan irama lagu",
+          "Supaya alat musik cepat rusak karena dipukul terlalu keras",
+          "Agar penyanyi lupa lirik lagu di tengah jalan",
+          "Karena ketukan kedua dan ketiga tidak memiliki bunyi"
+        ],
+        explanation: "Tekanan kuat pada ketukan pertama membantu pemain dan pendengar merasakan pergantian birama secara teratur."
+      },
+      {
+        id: 18,
+        category: "Seni Musik",
+        topic: "Alat Musik Melodis dan Ritmis",
+        question: "Perbedaan utama antara alat musik melodis dan alat musik ritmis adalah...",
+        options: [
+          "Alat musik melodis menghasilkan susunan nada/melodi, sedangkan alat musik ritmis mengatur irama tanpa nada tertentu",
+          "Alat musik ritmis selalu memakai senar, sedangkan melodis selalu memakai stik",
+          "Alat musik melodis tidak mengeluarkan bunyi sama sekali",
+          "Alat musik ritmis hanya boleh dimainkan saat malam hari"
+        ],
+        explanation: "Alat musik melodis membunyikan rangkaian nada (do-re-mi-fa-sol), sedangkan alat musik ritmis berfungsi mengiringi irama dan ketukan."
+      },
+      {
+        id: 19,
+        category: "Seni Musik",
+        topic: "Alat Musik Melodis dan Ritmis",
+        question: "Kelompok alat musik berikut yang termasuk alat musik ritmis adalah...",
+        options: [
+          "Gendang, tamborin, dan triangle",
+          "Pianika, recorder, dan biola",
+          "Gitar akustik, seruling, dan piano",
+          "Keyboard, suling bambu, dan gitar listrik"
+        ],
+        explanation: "Gendang, tamborin, dan triangle adalah alat musik ritmis karena menghasilkan pola ketukan/irama tanpa tangga nada pasti."
+      },
+      {
+        id: 20,
+        category: "Seni Musik",
+        topic: "Alat Musik Melodis dan Ritmis",
+        question: "Di Pesta Panen Kerajaan Nanas, Lani memainkan pianika untuk membawakan lagu daerah. Pianika termasuk alat musik...",
+        options: [
+          "Melodis",
+          "Ritmis",
+          "Harmonis perkusi",
+          "Gerak tari"
+        ],
+        explanation: "Pianika memiliki tuts bernada sehingga dapat memainkan melodi lagu dan termasuk alat musik melodis."
+      },
+      {
+        id: 21,
+        category: "Seni Musik",
+        topic: "Perbedaan Cara Memainkan Alat Musik",
+        question: "Pasangan alat musik dan cara memainkannya yang tepat adalah...",
+        options: [
+          "Gitar dimainkan dengan dipetik, sedangkan recorder dimainkan dengan ditiup",
+          "Biola dimainkan dengan dipukul palu, sedangkan gendang dimainkan dengan digesek",
+          "Marakas dimainkan dengan ditiup, sedangkan triangle dimainkan dengan dipetik",
+          "Pianika dimainkan dengan digesek penggaris, sedangkan tamborin ditiup"
+        ],
+        explanation: "Gitar menghasilkan bunyi dengan cara dipetik, sedangkan recorder (seruling) dimainkan dengan cara ditiup."
+      },
+      {
+        id: 22,
+        category: "Seni Musik",
+        topic: "Perbedaan Cara Memainkan Alat Musik",
+        question: "Biola dapat menghasilkan bunyi merdu terutama dengan cara...",
+        options: [
+          "Digesek menggunakan penggesek (bow) pada senarnya",
+          "Ditiup pada bagian lubang atasnya",
+          "Digoyangkan ke kiri dan ke kanan",
+          "Diinjak seperti pedal sepeda"
+        ],
+        explanation: "Biola umumnya dimainkan dengan menggesekkan bow pada senar-senarnya (meskipun bisa juga dipetik/pizzicato)."
+      },
+      {
+        id: 23,
+        category: "Seni Musik",
+        topic: "Perbedaan Cara Memainkan Alat Musik",
+        question: "Marakas menghasilkan bunyi gemerincing terutama dengan cara...",
+        options: [
+          "Digoyangkan",
+          "Ditiup",
+          "Digesek",
+          "Ditekan tutsnya seperti piano"
+        ],
+        explanation: "Marakas dimainkan dengan cara digoyangkan sehingga butiran di dalamnya saling berbenturan dan menghasilkan bunyi."
+      },
+      {
+        id: 24,
+        category: "Seni Musik",
+        topic: "Pengertian Tempo",
+        question: "Apa yang dimaksud dengan tempo dalam seni musik?",
+        options: [
+          "Cepat atau lambatnya kecepatan ketukan sebuah lagu dimainkan",
+          "Tinggi atau rendahnya warna suara penyanyi",
+          "Judul lagu yang ditulis di bagian paling bawah",
+          "Jumlah pemain musik di atas panggung"
+        ],
+        explanation: "Tempo adalah ukuran cepat atau lambatnya ketukan dalam memainkan sebuah lagu atau potongan musik."
+      },
+      {
+        id: 25,
+        category: "Seni Musik",
+        topic: "Pengertian Pola Irama",
+        question: "Pola irama dalam musik berkaitan dengan...",
+        options: [
+          "Susunan bunyi panjang dan pendek serta diam dalam suatu rangkaian ketukan",
+          "Warna cat pada badan alat musik",
+          "Panjang pendeknya tali sepatu penari",
+          "Nama daerah asal pencipta lagu"
+        ],
+        explanation: "Pola irama adalah susunan bunyi dengan panjang-pendek (dan jeda) yang teratur mengikuti ketukan."
+      },
+      {
+        id: 26,
+        category: "Seni Musik",
+        topic: "Pengertian Birama",
+        question: "Apa arti birama dalam pembelajaran seni musik?",
+        options: [
+          "Kelompok atau ruas ketukan yang jumlah dan tekanannya berulang secara teratur dalam lagu",
+          "Tanda berhenti selamanya di akhir lagu",
+          "Alat untuk mengukur kerasnya suara angin",
+          "Nama lain dari lirik lagu anak"
+        ],
+        explanation: "Birama adalah kelompok ketukan teratur yang dibatasi garis birama dalam penulisan notasi musik."
+      },
+      {
+        id: 27,
+        category: "Seni Musik",
+        topic: "Pengertian Tanda Birama",
+        question: "Tanda birama pada awal sebuah lagu biasanya ditulis berbentuk angka pecahan seperti 4/4 atau 3/4 yang menunjukkan...",
+        options: [
+          "Banyak ketukan dalam setiap birama dan nilai satuan ketukannya",
+          "Harga jual not balok di toko buku",
+          "Jumlah bait lagu yang harus dinyanyikan",
+          "Kecepatan angin di luar ruangan"
+        ],
+        explanation: "Tanda birama (misalnya 4/4 atau 3/4) menunjukkan banyaknya ketukan dalam tiap birama serta satuan ketukan dasarnya."
+      },
+      {
+        id: 28,
+        category: "Seni Musik",
+        topic: "4 Hal Penting Memainkan Alat Musik Melodis",
+        question: "Salah satu hal penting yang perlu diperhatikan saat memainkan alat musik melodis (seperti pianika atau recorder) adalah...",
+        options: [
+          "Ketepatan penjarian/posisi jari dan ketepatan nada yang dihasilkan",
+          "Membiarkan jari menutupi lubang sembarangan tanpa melihat nada",
+          "Menutup telinga agar tidak mendengar bunyi sendiri",
+          "Memainkan lagu tanpa memperhatikan pernapasan maupun tempo"
+        ],
+        explanation: "Saat memainkan alat musik melodis, ketepatan posisi jari (penjarian), pernapasan/teknik bunyi, ketepatan nada, dan tempo/dinamika sangat penting."
+      },
+      {
+        id: 29,
+        category: "Seni Musik",
+        topic: "4 Hal Penting Memainkan Alat Musik Melodis",
+        question: "Ketika meniup recorder agar nadanya tidak fals dan terdengar merdu, kita perlu menjaga...",
+        options: [
+          "Pernapasan yang teratur, posisi jari yang menutup lubang dengan rapat, serta ketepatan nada dan tempo",
+          "Tiupan yang terlalu keras dan tersentak-sentak di semua nada",
+          "Posisi jari yang melayang jauh dari lubang recorder",
+          "Kecepatan bermain yang selalu terburu-buru"
+        ],
+        explanation: "Empat hal utama memainkan alat musik melodis meliputi penjarian, pernapasan/teknik tiup atau petik, ketepatan nada, dan tempo/dinamika."
+      },
+      {
+        id: 30,
+        category: "Seni Musik",
+        topic: "4 Hal Penting Memainkan Alat Musik Melodis",
+        question: "Mengapa menjaga tempo dan dinamika (keras-lembut) penting saat memainkan melodi lagu?",
+        options: [
+          "Agar lagu terdengar teratur, ekspresif, dan enak didengar",
+          "Supaya nada-nada pada lagu menjadi acak",
+          "Agar pemain tidak perlu menghitung ketukan",
+          "Supaya suara alat musik hilang"
+        ],
+        explanation: "Tempo dan dinamika yang tepat membuat permainan alat musik melodis lebih tertib, hidup, dan bermakna."
+      },
+
+      // ==================== SENI TARI (31 - 45) ====================
+      {
+        id: 31,
+        category: "Seni Tari",
+        topic: "Gerakan Utama Permainan Engklek",
+        question: "Gerakan utama yang paling khas pada permainan tradisional engklek adalah...",
+        options: [
+          "Melompat menggunakan satu kaki dengan menjaga keseimbangan tubuh",
+          "Berguling ke belakang seperti senam lantai",
+          "Merangkak mundur sambil membawa beban berat",
+          "Berlari zig-zag menggunakan sepeda roda tiga"
+        ],
+        explanation: "Permainan engklek identik dengan gerakan melompat satu kaki (serta mendarat dan menjaga keseimbangan) pada petak-petak yang telah digambar."
+      },
+      {
+        id: 32,
+        category: "Seni Tari",
+        topic: "Gerakan Utama Permainan Engklek",
+        question: "Saat mendarat setelah melompat satu kaki di permainan engklek, sikap tubuh yang baik adalah...",
+        options: [
+          "Mendarat dengan lentur dan menjaga keseimbangan agar tidak terjatuh atau menginjak garis",
+          "Mendarat dengan kaki kaku dan langsung terjatuh ke samping",
+          "Menutup mata rapat-rapat saat melompat",
+          "Menginjak garis pembatas petak dengan sengaja"
+        ],
+        explanation: "Mendarat dengan lentur dan terjaga keseimbangannya membantu pemain tetap berada di dalam petak dan tidak gugur."
+      },
+      {
+        id: 33,
+        category: "Seni Tari",
+        topic: "Unsur Tempo dan Irama dalam Gerak",
+        question: "Dalam gerak tari maupun gerak permainan seperti engklek, unsur tempo dan irama berperan untuk...",
+        options: [
+          "Mengatur cepat-lambat dan ritme gerakan tubuh agar selaras dan teratur",
+          "Mengubah warna pakaian penari secara otomatis",
+          "Menghilangkan kebutuhan untuk melangkah",
+          "Menjadikan gerak tanpa hitungan sama sekali"
+        ],
+        explanation: "Tempo menentukan cepat atau lambatnya gerak, sedangkan irama mengatur pola ketukan gerak sehingga tarian atau permainan tampak selaras."
+      },
+      {
+        id: 34,
+        category: "Seni Tari",
+        topic: "Unsur Tempo dan Irama dalam Gerak",
+        question: "Jika iringan musik atau hitungan berubah menjadi lebih cepat, maka penari sebaiknya...",
+        options: [
+          "Menyesuaikan tempo geraknya agar tetap selaras dengan irama",
+          "Berhenti bergerak dan duduk di lantai",
+          "Mengabaikan irama sepenuhnya",
+          "Melompat keluar dari arena tari"
+        ],
+        explanation: "Kesesuaian antara gerak tubuh dan irama/tempo membuat gerak tari terlihat kompak dan beraturan."
+      },
+      {
+        id: 35,
+        category: "Seni Tari",
+        topic: "Manfaat Permainan Engklek",
+        question: "Manakah yang merupakan manfaat bermain engklek bagi anak-anak?",
+        options: [
+          "Melatih keseimbangan tubuh, ketangkasan, dan sportivitas/kerja sama",
+          "Membuat otot kaki menjadi kaku karena tidak pernah bergerak",
+          "Mengurangi kemampuan konsentrasi saat melompat",
+          "Menghindari interaksi dengan teman bermain"
+        ],
+        explanation: "Bermain engklek melatih keseimbangan, kelincahan/ketangkasan, kebugaran jasmani, serta sikap saling menghargai antarteman."
+      },
+      {
+        id: 36,
+        category: "Seni Tari",
+        topic: "Manfaat Permainan Engklek",
+        question: "Selain melatih keseimbangan, bermain engklek di halaman bersama teman juga bermanfaat untuk...",
+        options: [
+          "Melatih ketangkasan gerak kaki dan mengantre giliran bermain dengan tertib",
+          "Belajar mengendarai mobil balap",
+          "Membuat lapangan menjadi berlubang dalam",
+          "Menggantikan pelajaran membaca buku"
+        ],
+        explanation: "Bermain engklek melatih ketangkasan fisik sekaligus membiasakan anak antre, jujur, dan bermain sportif bersama teman."
+      },
+      {
+        id: 37,
+        category: "Seni Tari",
+        topic: "Eksplorasi Gerak Permainan Engklek",
+        question: "Yang dimaksud eksplorasi gerak pada permainan engklek adalah...",
+        options: [
+          "Mencoba berbagai variasi gerak seperti arah, level, atau cara melompat secara kreatif",
+          "Hanya diam berdiri di satu titik tanpa mencoba variasi gerak",
+          "Menghapus semua gambar petak sebelum bermain",
+          "Melanggar aturan permainan agar cepat menang"
+        ],
+        explanation: "Eksplorasi gerak berarti mencoba berbagai kemungkinan gerak—seperti variasi arah, level tinggi-rendah, atau ayunan tangan—secara kreatif."
+      },
+      {
+        id: 38,
+        category: "Seni Tari",
+        topic: "Eksplorasi Gerak Permainan Engklek",
+        question: "Contoh eksplorasi gerak saat berlatih gerak tari bertema permainan engklek adalah...",
+        options: [
+          "Mengubah arah hadap, mengayunkan tangan untuk menjaga seimbang, dan mengatur tempo lompatan",
+          "Tidur terlentang sepanjang lagu berlangsung",
+          "Melempar batu ke arah penonton",
+          "Berjalan keluar ruangan tanpa aba-aba"
+        ],
+        explanation: "Mengubah arah, level, tempo, dan gerak penyeimbang tangan termasuk bentuk eksplorasi gerak yang kreatif dan aman."
+      },
+      {
+        id: 39,
+        category: "Seni Tari",
+        topic: "Alat dan Sarana Permainan Engklek",
+        question: "Alat dan sarana utama yang digunakan dalam permainan engklek adalah...",
+        options: [
+          "Gacuk (pecahan genteng/kreweng atau batu pipih) dan gambar petak lapangan",
+          "Bola basket besar dan ring setinggi tiga meter",
+          "Raket bulu tangkis dan kok",
+          "Papan catur dan bidak kuda"
+        ],
+        explanation: "Permainan engklek membutuhkan petak-petak yang digambar di tanah/lantai serta gacuk (seperti kreweng/pecahan genteng atau batu pipih) untuk dilempar ke petak."
+      },
+      {
+        id: 40,
+        category: "Seni Tari",
+        topic: "Alat dan Sarana Permainan Engklek",
+        question: "Benda pipih seperti pecahan genteng (kreweng) atau batu kecil yang dilempar ke dalam petak engklek disebut...",
+        options: [
+          "Gacuk",
+          "Gawang",
+          "Tongkat estafet",
+          "Palu"
+        ],
+        explanation: "Dalam permainan engklek, batu pipih atau pecahan genteng yang dilempar ke petak sasaran dikenal dengan sebutan gacuk."
+      },
+      {
+        id: 41,
+        category: "Seni Tari",
+        topic: "Jenis Gambar / Lapangan Engklek",
+        question: "Berikut ini yang merupakan contoh bentuk gambar lapangan engklek di berbagai daerah adalah...",
+        options: [
+          "Bentuk pesawat (baling-baling), gunung, atau orang/rumah",
+          "Bentuk lapangan sepak bola lengkap dengan kiper",
+          "Bentuk kolam renang olimpiade",
+          "Bentuk jalur kereta api"
+        ],
+        explanation: "Lapangan engklek memiliki beragam pola gambar tradisional, antara lain bentuk pesawat/baling-baling, gunung, atau orang/rumah."
+      },
+      {
+        id: 42,
+        category: "Seni Tari",
+        topic: "Jenis Gambar / Lapangan Engklek",
+        question: "Lapangan engklek yang memiliki bagian sayap di kiri dan kanan menyerupai kapal terbang sering disebut pola...",
+        options: [
+          "Pesawat atau baling-baling",
+          "Lingkaran tenis meja",
+          "Lintasan lari gawang",
+          "Papan karambol"
+        ],
+        explanation: "Pola engklek dengan petak sayap di sisi kiri dan kanan sering dikenal sebagai bentuk pesawat atau baling-baling."
+      },
+      {
+        id: 43,
+        category: "Seni Tari",
+        topic: "Pengertian Engklek, Egrang, dan Bentengan",
+        question: "Permainan tradisional yang dimainkan dengan berjalan atau melangkah di atas sepasang bambu bertumpuan pijakan kaki disebut...",
+        options: [
+          "Egrang",
+          "Engklek",
+          "Bentengan",
+          "Congklak"
+        ],
+        explanation: "Egrang adalah permainan tradisional menggunakan sepasang tongkat/bambu panjang yang dilengkapi pijakan kaki sehingga pemain berjalan di ketinggian."
+      },
+      {
+        id: 44,
+        category: "Seni Tari",
+        topic: "Pengertian Engklek, Egrang, dan Bentengan",
+        question: "Permainan tradisional yang dimainkan oleh dua kelompok dengan saling menjaga tiang/pohon/tempat sebagai 'benteng' dan berusaha menyentuh lawan serta merebut benteng lawan disebut...",
+        options: [
+          "Bentengan",
+          "Egrang",
+          "Engklek",
+          "Lompat tali karet"
+        ],
+        explanation: "Bentengan adalah permainan kelompok yang menekankan kecepatan, strategi, dan kerja sama untuk mempertahankan benteng sendiri sekaligus menyentuh lawan."
+      },
+      {
+        id: 45,
+        category: "Seni Tari",
+        topic: "Pengertian Engklek, Egrang, dan Bentengan",
+        question: "Perbedaan yang tepat antara permainan engklek dan egrang adalah...",
+        options: [
+          "Engklek melompat satu kaki pada petak bergambar dengan gacuk, sedangkan egrang berjalan menggunakan sepasang bambu berpijakan",
+          "Engklek selalu memakai dua bambu panjang, sedangkan egrang tidak memakai kaki",
+          "Egrang dimainkan dengan melempar gacuk ke petak lantai",
+          "Engklek dan egrang adalah permainan yang sama persis tanpa perbedaan alat"
+        ],
+        explanation: "Engklek menggunakan petak bergambar dan gacuk dengan lompatan satu kaki, sedangkan egrang menggunakan sepasang bambu berpijakan kaki."
+      },
+
+      // ==================== SENI TEATER (46 - 60) ====================
+      {
+        id: 46,
+        category: "Seni Teater",
+        topic: "Memahami Isi Cerita dari Potongan Dialog",
+        question: "Bacalah potongan dialog berikut:\nRaka: \"Aduh, rantai sepedaku lepas di tengah jalan!\"\nTara: \"Sini, aku bantu pasang lagi supaya kita bisa pulang bersama.\"\nIsi cerita dari potongan dialog tersebut adalah...",
+        options: [
+          "Tara membantu Raka memasang rantai sepeda yang lepas agar bisa pulang bersama",
+          "Raka dan Tara sedang memanen nanas di kebun raja",
+          "Tara marah karena sepedanya hilang dicuri",
+          "Raka lupa membawa buku pelajaran matematika"
+        ],
+        explanation: "Dari kata-kata tokohnya, terlihat jelas bahwa sepeda Raka lepas rantainya dan Tara menawarkan bantuan untuk memperbaikinya."
+      },
+      {
+        id: 47,
+        category: "Seni Teater",
+        topic: "Memahami Isi Cerita dari Potongan Dialog",
+        question: "Bacalah dialog berikut:\nNia: \"Wah, langit mendung gelap sekali dan awannya tebal.\"\nBayu: \"Cepat kita bereskan jemuran sebelum hujan deras turun!\"\nSuasana yang tergambar dalam cerita tersebut adalah...",
+        options: [
+          "Cuaca akan hujan sehingga tokoh bergegas merapikan jemuran",
+          "Matahari bersinar terik di tengah padang pasir",
+          "Mereka sedang merayakan ulang tahun di malam hari",
+          "Salju turun lebat di pegunungan bersalju"
+        ],
+        explanation: "Petunjuk 'langit mendung gelap' dan 'sebelum hujan deras turun' menunjukkan bahwa hujan akan segera turun."
+      },
+      {
+        id: 48,
+        category: "Seni Teater",
+        topic: "Menirukan Gerakan Alam (Imitatif)",
+        question: "Dalam seni teater, menirukan gerakan benda atau peristiwa alam—seperti pohon tertiup angin, ombak laut, atau daun jatuh—disebut gerak...",
+        options: [
+          "Imitatif",
+          "Statis diam",
+          "Aritmatika",
+          "Rekaman suara"
+        ],
+        explanation: "Gerak imitatif adalah gerak menirukan sesuatu yang diamati, seperti gerakan alam (angin, ombak, pohon, hujan) atau hewan."
+      },
+      {
+        id: 49,
+        category: "Seni Teater",
+        topic: "Menirukan Gerakan Alam (Imitatif)",
+        question: "Jika seorang pemeran teater ingin memperagakan gerak imitatif 'pohon kelapa tertiup angin kencang', gerakan yang paling tepat adalah...",
+        options: [
+          "Berdiri tegak sebagai batang lalu meliuk dan melambai mengikuti arah angin",
+          "Duduk diam tanpa menggerakkan tangan maupun tubuh",
+          "Berbaring tidur dan tidak bergerak sama sekali",
+          "Menulis di papan tulis"
+        ],
+        explanation: "Menirukan pohon tertiup angin dilakukan dengan membayangkan batang kokoh dan daun/cabang yang meliuk sesuai hembusan angin."
+      },
+      {
+        id: 50,
+        category: "Seni Teater",
+        topic: "Menirukan Gerakan Alam (Imitatif)",
+        question: "Contoh gerakan imitatif dari fenomena alam selain angin bertiup adalah...",
+        options: [
+          "Gerakan ombak yang bergulung pelan lalu pecah di pantai",
+          "Membaca kamus bahasa Inggris",
+          "Menghitung uang kembalian di kasir",
+          "Memasang kancing baju seragam"
+        ],
+        explanation: "Ombak yang bergulung adalah salah satu fenomena alam yang dapat ditirukan melalui gerak imitatif dalam latihan teater."
+      },
+      {
+        id: 51,
+        category: "Seni Teater",
+        topic: "Syarat Menjadi Pendongeng",
+        question: "Syarat penting agar seseorang menjadi pendongeng yang menarik bagi penonton adalah...",
+        options: [
+          "Menguasai isi cerita, berbicara jelas (artikulasi baik), ekspresif, dan percaya diri",
+          "Berbicara berbisik sepanjang cerita agar tidak terdengar",
+          "Membaca cerita dengan datar tanpa ekspresi wajah atau suara",
+          "Membelakangi penonton dan menutup muka dengan buku"
+        ],
+        explanation: "Pendongeng yang baik perlu menguasai cerita, memiliki artikulasi jelas, intonasi dan ekspresi yang hidup, serta rasa percaya diri."
+      },
+      {
+        id: 52,
+        category: "Seni Teater",
+        topic: "Syarat Menjadi Pendongeng",
+        question: "Mengapa seorang pendongeng perlu mengubah tinggi-rendah dan cepat-lambat suara (intonasi) saat bercerita?",
+        options: [
+          "Untuk membedakan watak tokoh dan menghidupkan suasana cerita agar tidak membosankan",
+          "Agar pita suara menjadi serak dan tidak bisa bersuara",
+          "Supaya penonton tertidur pulas di tengah dongeng",
+          "Karena semua tokoh harus bersuara sama persis"
+        ],
+        explanation: "Intonasi yang bervariasi membantu pendengar membedakan tokoh serta merasakan ketegangan, kegembiraan, atau sedihnya cerita."
+      },
+      {
+        id: 53,
+        category: "Seni Teater",
+        topic: "Mengenali Ekspresi Wajah",
+        question: "Ketika seorang tokoh teater alisnya berkerut tajam, mata melotot, dan rahang menegang sambil berkata dengan suara tegas, ekspresi wajah yang ditunjukkan adalah...",
+        options: [
+          "Marah",
+          "Mengantuk pulas",
+          "Malu-malu kucing",
+          "Tersipu senang"
+        ],
+        explanation: "Alis berkerut tajam dan raut muka tegang umumnya menunjukkan ekspresi marah."
+      },
+      {
+        id: 54,
+        category: "Seni Teater",
+        topic: "Mengenali Ekspresi Wajah",
+        question: "Mata terbuka lebar, mulut sedikit terbuka, dan alis terangkat tinggi saat melihat kejutan tak terduga merupakan ciri ekspresi...",
+        options: [
+          "Terkejut",
+          "Bosan berat",
+          "Sedih menangis",
+          "Berbisik rahasia"
+        ],
+        explanation: "Mata membelalak dan alis terangkat tinggi adalah tanda umum ekspresi terkejut."
+      },
+      {
+        id: 55,
+        category: "Seni Teater",
+        topic: "Mengenali Ekspresi Wajah",
+        question: "Senyum cerah dan mata berbinar saat menerima hadiah Mahkota Nanas menunjukkan ekspresi...",
+        options: [
+          "Senang atau gembira",
+          "Marah besar",
+          "Ketakutan",
+          "Sangat sedih"
+        ],
+        explanation: "Senyum cerah dan raut wajah berseri menandakan perasaan senang atau gembira."
+      },
+      {
+        id: 56,
+        category: "Seni Teater",
+        topic: "Pengertian Monolog",
+        question: "Apa yang dimaksud dengan monolog dalam seni teater?",
+        options: [
+          "Pertunjukan atau ucapan yang dibawakan oleh satu orang tokoh seorang diri untuk mengungkapkan pikiran dan perasaannya",
+          "Percakapan tanya jawab antara lima tokoh di atas panggung",
+          "Tarian kelompok tanpa suara dan tanpa alur cerita",
+          "Bagian tirai yang menutup panggung di akhir acara"
+        ],
+        explanation: "Monolog adalah seni berbicara seorang diri oleh satu pemeran di atas pentas untuk menyampaikan perasaan, pikiran, atau kisah tokohnya."
+      },
+      {
+        id: 57,
+        category: "Seni Teater",
+        topic: "Pengertian Narator",
+        question: "Dalam sebuah pertunjukan cerita atau teater, tugas utama seorang narator adalah...",
+        options: [
+          "Membawakan alur atau menghubungkan jalannya cerita dari luar peran tokoh-tokohnya",
+          "Menjual tiket masuk di pintu gerbang sekolah",
+          "Mengatur lampu sorot dan sound system",
+          "Menjadi satu-satunya benda mati di atas panggung"
+        ],
+        explanation: "Narator berperan sebagai pencerita yang mengantarkan latar, waktu, dan alur cerita sehingga penonton mudah mengikuti jalan cerita."
+      },
+      {
+        id: 58,
+        category: "Seni Teater",
+        topic: "Pengertian Monolog dan Narator",
+        question: "Perbedaan antara narator dan pemeran monolog adalah...",
+        options: [
+          "Narator menceritakan alur kisah kepada penonton, sedangkan monolog diucapkan tokoh seorang diri mengungkapkan batin/perasaannya",
+          "Narator tidak pernah berbicara, sedangkan monolog selalu diucapkan oleh sepuluh orang bersamaan",
+          "Monolog hanya ditulis di belakang panggung tanpa diucapkan",
+          "Narator adalah nama alat musik tiup dari bambu"
+        ],
+        explanation: "Narator membawakan narasi/alur cerita, sedangkan monolog adalah tuturan satu tokoh yang mengungkapkan pikiran atau perasaannya."
+      },
+      {
+        id: 59,
+        category: "Seni Teater",
+        topic: "Dialog 3 Orang: Persiapan Bermain Bola",
+        question: "Bacalah dialog 3 orang berikut:\nDito: \"Aku sudah menyiapkan bola dan memompanya sampai pas.\"\nRani: \"Aku memakai sepatu olahraga dan kaos kaki yang nyaman.\"\nFajar: \"Aku juga membawa botol air minum agar tidak kehausan saat bermain.\"\nTopik utama percakapan ketiga tokoh tersebut adalah...",
+        options: [
+          "Persiapan perlengkapan sebelum bermain bola",
+          "Cara memasak sup nanas di dapur istana",
+          "Jadwal ulangan kenaikan kelas bulan depan",
+          "Cara menanam padi di sawah"
+        ],
+        explanation: "Ketiga tokoh saling menyebutkan perlengkapan yang mereka siapkan—bola, sepatu olahraga, dan air minum—sebelum bermain bola."
+      },
+      {
+        id: 60,
+        category: "Seni Teater",
+        topic: "Dialog 3 Orang: Persiapan Bermain Bola",
+        question: "Dalam dialog persiapan bermain bola antara Dito, Rani, dan Fajar, peran Fajar membawa botol air minum menunjukkan sikap...",
+        options: [
+          "Peduli pada kesehatan dan kebutuhan tubuh saat berolahraga",
+          "Tidak mau ikut bermain bola sama sekali",
+          "Lupa membawa perlengkapan apa pun",
+          "Ingin menghentikan permainan sebelum dimulai"
+        ],
+        explanation: "Membawa air minum saat bermain bola adalah persiapan penting agar tubuh tetap terhidrasi dan tidak mudah lemas."
+      }
+    ];
+
+    // Konfigurasi kategori untuk tampilan badge, warna, dan rekap
+    const CATEGORY_META = {
+      "Seni Rupa": {
+        icon: "🎨",
+        badgeClass: "bg-amber-100 text-amber-900 border-amber-300",
+        barClass: "bg-amber-500"
+      },
+      "Seni Musik": {
+        icon: "🎵",
+        badgeClass: "bg-emerald-100 text-emerald-900 border-emerald-300",
+        barClass: "bg-emerald-500"
+      },
+      "Seni Tari": {
+        icon: "💃",
+        badgeClass: "bg-teal-100 text-teal-900 border-teal-300",
+        barClass: "bg-teal-500"
+      },
+      "Seni Teater": {
+        icon: "🎭",
+        badgeClass: "bg-orange-100 text-orange-900 border-orange-300",
+        barClass: "bg-orange-500"
+      }
+    };
+
+    const OPTION_LETTERS = ["A", "B", "C", "D"];
+    const POINTS_PER_CORRECT = 20;
+
+    /**
+     * State Aplikasi
+     * - activeFilter: 'ALL' atau nama kategori
+     * - questionOrder: array ID soal teracak sesuai urutan kuis aktif
+     * - shuffledOptionsMap: { [questionId]: Array<{ text: string, isCorrect: boolean }> }
+     * - answersMap: { [questionId]: { selectedIndex: number, isCorrect: boolean } }
+     * - currentIndex: indeks pada daftar soal yang sedang ditampilkan (filteredList)
+     */
+    let state = {
+      activeFilter: "ALL",
+      questionOrder: [],
+      shuffledOptionsMap: {},
+      answersMap: {},
+      currentIndex: 0
+    };
+
+    /**
+     * Algoritma Fisher-Yates Shuffle agar urutan soal dan opsi A-D benar-benar acak
+     * sehingga posisi jawaban benar tersebar dan tidak menumpuk di huruf A saja.
+     */
+    function fisherYatesShuffle(arr) {
+      const copy = arr.slice();
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    /**
+     * Menghasilkan opsi teracak untuk setiap soal, dan menghindari situasi
+     * jika seluruh soal berturut-turut jatuh pada indeks 0 secara kebetulan.
+     */
+    function buildShuffledOptionsForAll() {
+      const map = {};
+      for (const q of QUESTION_BANK) {
+        const taggedOptions = q.options.map((text, idx) => ({
+          text,
+          isCorrect: idx === 0 // Pada bank soal, indeks 0 adalah jawaban benar awal
+        }));
+        map[q.id] = fisherYatesShuffle(taggedOptions);
+      }
+      return map;
+    }
+
+    /**
+     * Menginisialisasi ulang urutan soal dan acakan opsi jawaban.
+     * @param {boolean} clearAnswers - true untuk mereset jawaban/skor, false untuk mengacak ulang soal & opsi sambil mempertahankan jika diperlukan
+     */
+    function initializeQuiz(clearAnswers = true) {
+      try {
+        // Acak urutan soal di setiap bidang agar setiap sesi terasa segar
+        const categories = ["Seni Rupa", "Seni Musik", "Seni Tari", "Seni Teater"];
+        let combinedOrder = [];
+        for (const cat of categories) {
+          const catIds = QUESTION_BANK
+            .filter(q => q.category === cat)
+            .map(q => q.id);
+          combinedOrder = combinedOrder.concat(fisherYatesShuffle(catIds));
+        }
+
+        // Acak keseluruhan urutan 60 soal (tetap 15 per bidang, tersebar alami)
+        state.questionOrder = fisherYatesShuffle(combinedOrder);
+        state.shuffledOptionsMap = buildShuffledOptionsForAll();
+
+        if (clearAnswers) {
+          state.answersMap = {};
+        } else {
+          // Jika opsi diacak ulang tanpa mereset skor, evaluasi ulang status benar/salah jawaban yang sudah dipilih
+          for (const [qIdStr, ans] of Object.entries(state.answersMap)) {
+            const qId = Number(qIdStr);
+            const opts = state.shuffledOptionsMap[qId];
+            if (opts && opts[ans.selectedIndex]) {
+              ans.isCorrect = Boolean(opts[ans.selectedIndex].isCorrect);
+            }
+          }
+        }
+
+        state.currentIndex = 0;
+        renderAll();
+      } catch (err) {
+        showToast("⚠️", "Terjadi kendala saat memuat soal. Coba muat ulang halaman.");
+        console.error(err);
+      }
+    }
+
+    /**
+     * Tombol Acak Ulang Soal & Opsi kapan saja
+     */
+    function reshuffleQuiz(resetScores = true) {
+      initializeQuiz(resetScores);
+      closeSummaryScreen();
+      showToast("🔀", resetScores
+        ? "Urutan 60 soal & pilihan A–D telah diacak ulang dari awal!"
+        : "Pilihan A–D & urutan soal telah diacak ulang!"
+      );
+    }
+
+    /**
+     * Reset penuh ujian dari layar rekap
+     */
+    function resetEntireExam(reshuffle = true) {
+      if (reshuffle) {
+        initializeQuiz(true);
+      } else {
+        state.answersMap = {};
+        state.currentIndex = 0;
+        renderAll();
+      }
+      closeSummaryScreen();
+      showToast("👑", "Petualangan baru di Kerajaan Nanas dimulai!");
+    }
+
+    /**
+     * Mengubah filter bidang seni
+     */
+    function setCategoryFilter(filterName) {
+      state.activeFilter = filterName;
+      state.currentIndex = 0;
+      closeSummaryScreen();
+      updateFilterButtonsUI();
+      renderAll();
+    }
+
+    /**
+     * Mengambil daftar objek soal aktif sesuai filter yang dipilih
+     */
+    function getFilteredQuestions() {
+      const orderedQuestions = state.questionOrder
+        .map(id => QUESTION_BANK.find(q => q.id === id))
+        .filter(Boolean);
+
+      if (state.activeFilter === "ALL") {
+        return orderedQuestions;
+      }
+      return orderedQuestions.filter(q => q.category === state.activeFilter);
+    }
+
+    /**
+     * Memperbarui tampilan tombol filter aktif
+     */
+    function updateFilterButtonsUI() {
+      const buttons = document.querySelectorAll(".filter-btn");
+      buttons.forEach(btn => {
+        const f = btn.getAttribute("data-filter");
+        if (f === state.activeFilter) {
+          btn.className = "filter-btn px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer bg-amber-900 text-amber-50 shadow-sm";
+        } else {
+          btn.className = "filter-btn px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer bg-amber-100 hover:bg-amber-200 text-amber-900";
+        }
+      });
+    }
+
+    /**
+     * Menghitung statistik keseluruhan dan per bidang seni
+     */
+    function computeStats() {
+      const totalQuestions = QUESTION_BANK.length;
+      let answeredCount = 0;
+      let correctCount = 0;
+
+      const byCategory = {
+        "Seni Rupa": { total: 0, answered: 0, correct: 0 },
+        "Seni Musik": { total: 0, answered: 0, correct: 0 },
+        "Seni Tari": { total: 0, answered: 0, correct: 0 },
+        "Seni Teater": { total: 0, answered: 0, correct: 0 }
+      };
+
+      for (const q of QUESTION_BANK) {
+        byCategory[q.category].total += 1;
+        const ans = state.answersMap[q.id];
+        if (ans) {
+          answeredCount += 1;
+          byCategory[q.category].answered += 1;
+          if (ans.isCorrect) {
+            correctCount += 1;
+            byCategory[q.category].correct += 1;
+          }
+        }
+      }
+
+      const gems = correctCount * POINTS_PER_CORRECT;
+      const scoreOutOf100 = Math.round((correctCount / totalQuestions) * 100);
+      const progressPercent = Math.round((answeredCount / totalQuestions) * 100);
+
+      return {
+        totalQuestions,
+        answeredCount,
+        correctCount,
+        gems,
+        scoreOutOf100,
+        progressPercent,
+        byCategory
+      };
+    }
+
+    /**
+     * Merender seluruh bagian antarmuka
+     */
+    function renderAll() {
+      const stats = computeStats();
+      renderHeaderStats(stats);
+      renderCurrentQuestion();
+      renderQuestionNavigator();
+      renderSidebarCategoryStats(stats);
+    }
+
+    /**
+     * Merender header skor, permata nanas, dan bilah progres
+     */
+    function renderHeaderStats(stats) {
+      document.getElementById("header-gems").textContent = `${stats.gems} Poin`;
+      document.getElementById("header-correct").textContent = `${stats.correctCount} / ${stats.totalQuestions}`;
+      document.getElementById("progress-label").textContent =
+        `Progres Misi Kerajaan Nanas: ${stats.answeredCount} dari ${stats.totalQuestions} soal dijawab`;
+      document.getElementById("progress-percent").textContent = `${stats.progressPercent}%`;
+      document.getElementById("progress-bar").style.width = `${stats.progressPercent}%`;
+    }
+
+    /**
+     * Merender kartu soal aktif, pilihan A–D, dan kotak umpan balik
+     */
+    function renderCurrentQuestion() {
+      const list = getFilteredQuestions();
+      if (list.length === 0) return;
+
+      if (state.currentIndex < 0) state.currentIndex = 0;
+      if (state.currentIndex >= list.length) state.currentIndex = list.length - 1;
+
+      const q = list[state.currentIndex];
+      const meta = CATEGORY_META[q.category] || { icon: "🍍", badgeClass: "bg-amber-100 text-amber-900 border-amber-300" };
+      const options = state.shuffledOptionsMap[q.id] || [];
+      const userAnswer = state.answersMap[q.id] || null;
+
+      // Badge nomor, kategori, topik, dan status
+      document.getElementById("q-number-badge").textContent =
+        `Soal ${state.currentIndex + 1} / ${list.length} (ID #${q.id})`;
+
+      const catBadge = document.getElementById("q-category-badge");
+      catBadge.className = `inline-flex items-center gap-1.5 px-3 py-1 rounded-xl border font-bold text-xs sm:text-sm ${meta.badgeClass}`;
+      catBadge.innerHTML = `<span>${meta.icon}</span><span>${q.category}</span>`;
+
+      document.getElementById("q-topic-badge").textContent = q.topic;
+
+      const statusPill = document.getElementById("q-status-pill");
+      if (!userAnswer) {
+        statusPill.className = "text-xs font-bold px-2.5 py-1 rounded-full bg-amber-100 text-amber-800 border border-amber-300";
+        statusPill.textContent = "Belum Dijawab";
+      } else if (userAnswer.isCorrect) {
+        statusPill.className = "text-xs font-bold px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-300";
+        statusPill.textContent = "✓ Benar (+20 💎)";
+      } else {
+        statusPill.className = "text-xs font-bold px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 border border-rose-300";
+        statusPill.textContent = "✗ Kurang Tepat";
+      }
+
+      // Teks soal dengan dukungan baris baru untuk potongan dialog
+      const qTextEl = document.getElementById("q-text");
+      qTextEl.innerHTML = escapeHtml(q.question).replace(/\n/g, "<br>");
+
+      // Render pilihan ganda A, B, C, D
+      const optionsContainer = document.getElementById("options-container");
+      optionsContainer.innerHTML = "";
+
+      options.forEach((opt, idx) => {
+        const letter = OPTION_LETTERS[idx] || String(idx + 1);
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.setAttribute("role", "radio");
+        btn.setAttribute("aria-checked", userAnswer && userAnswer.selectedIndex === idx ? "true" : "false");
+
+        let cardStyle = "bg-amber-50/50 hover:bg-amber-100/80 border-amber-200 hover:border-amber-400 text-slate-800";
+        let letterStyle = "bg-white border-amber-300 text-amber-900";
+        let rightIndicator = "";
+
+        if (userAnswer) {
+          const isSelected = userAnswer.selectedIndex === idx;
+          if (opt.isCorrect) {
+            // Selalu sorot jawaban benar dengan warna hijau jelas
+            cardStyle = "bg-emerald-50 border-2 border-emerald-500 text-emerald-950 shadow-sm";
+            letterStyle = "bg-emerald-600 border-emerald-600 text-white";
+            rightIndicator = `<span class="ml-auto shrink-0 inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-emerald-200 text-emerald-900">✓ Benar</span>`;
+          } else if (isSelected && !opt.isCorrect) {
+            // Pilihan yang dipilih siswa tapi salah diberi warna merah jelas
+            cardStyle = "bg-rose-50 border-2 border-rose-500 text-rose-950 shadow-sm";
+            letterStyle = "bg-rose-600 border-rose-600 text-white";
+            rightIndicator = `<span class="ml-auto shrink-0 inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-rose-200 text-rose-900">✗ Pilihanmu</span>`;
+          } else {
+            cardStyle = "bg-slate-50/80 border-slate-200 text-slate-500 opacity-80";
+            letterStyle = "bg-slate-200 border-slate-300 text-slate-600";
+          }
+        }
+
+        btn.className = `w-full text-left p-3.5 sm:p-4 rounded-2xl border transition flex items-center gap-3 sm:gap-3.5 cursor-pointer ${cardStyle}`;
+        btn.innerHTML = `
+          <span class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl border-2 font-display font-bold text-sm sm:text-base flex items-center justify-center shrink-0 transition ${letterStyle}">
+            ${letter}
+          </span>
+          <span class="text-xs sm:text-base font-semibold leading-snug flex-1">${escapeHtml(opt.text)}</span>
+          ${rightIndicator}
+        `;
+
+        btn.addEventListener("click", () => handleSelectOption(q.id, idx));
+        optionsContainer.appendChild(btn);
+      });
+
+      // Render kotak umpan balik & penjelasan singkat
+      renderFeedbackBox(q, userAnswer, options);
+
+      // Update tombol navigasi Sebelumnya / Selanjutnya
+      document.getElementById("btn-prev").disabled = state.currentIndex === 0;
+      const nextBtn = document.getElementById("btn-next");
+      if (state.currentIndex === list.length - 1) {
+        nextBtn.innerHTML = `<span>Lihat Rekap Nilai</span><span>👑</span>`;
+        nextBtn.onclick = () => openSummaryScreen();
+      } else {
+        nextBtn.innerHTML = `<span>Soal Berikutnya</span><span>➡️</span>`;
+        nextBtn.onclick = () => navigateQuestion(1);
+      }
+    }
+
+    /**
+     * Menampilkan umpan balik hijau/merah + penjelasan singkat setelah siswa memilih jawaban
+     */
+    function renderFeedbackBox(question, userAnswer, options) {
+      const box = document.getElementById("feedback-box");
+      if (!userAnswer) {
+        box.classList.add("hidden");
+        return;
+      }
+
+      box.classList.remove("hidden");
+      const iconEl = document.getElementById("feedback-icon");
+      const titleEl = document.getElementById("feedback-title");
+      const pointsEl = document.getElementById("feedback-points");
+      const expEl = document.getElementById("feedback-explanation");
+
+      const correctOptIndex = options.findIndex(o => o.isCorrect);
+      const correctLetter = OPTION_LETTERS[correctOptIndex] || "";
+
+      if (userAnswer.isCorrect) {
+        box.className = "mt-5 rounded-2xl p-4 sm:p-5 border-2 bg-emerald-50/95 border-emerald-400 animate-pop-in";
+        iconEl.textContent = "💎";
+        titleEl.className = "font-display text-base sm:text-lg font-bold text-emerald-900";
+        titleEl.textContent = "Hebat! Jawabanmu Tepat!";
+        pointsEl.className = "text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-emerald-200 text-emerald-900";
+        pointsEl.textContent = `+${POINTS_PER_CORRECT} Permata Nanas`;
+        expEl.innerHTML = `<span class="font-bold text-emerald-900">Penjelasan (${correctLetter}):</span> ${escapeHtml(question.explanation)}`;
+      } else {
+        box.className = "mt-5 rounded-2xl p-4 sm:p-5 border-2 bg-rose-50/95 border-rose-400 animate-pop-in";
+        iconEl.textContent = "🍍";
+        titleEl.className = "font-display text-base sm:text-lg font-bold text-rose-900";
+        titleEl.textContent = "Belum Tepat, Yuk Pelajari Penjelasannya!";
+        pointsEl.className = "text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-rose-200 text-rose-900";
+        pointsEl.textContent = `Jawaban Benar: Opsi ${correctLetter}`;
+        expEl.innerHTML = `<span class="font-bold text-rose-900">Penjelasan (${correctLetter}):</span> ${escapeHtml(question.explanation)}`;
+      }
+    }
+
+    /**
+     * Menangani saat siswa mengklik salah satu pilihan A, B, C, atau D
+     */
+    function handleSelectOption(questionId, optionIndex) {
+      const options = state.shuffledOptionsMap[questionId];
+      if (!options || !options[optionIndex]) return;
+
+      const previousAnswer = state.answersMap[questionId];
+      const wasAlreadyCorrect = previousAnswer ? previousAnswer.isCorrect : false;
+      const nowCorrect = Boolean(options[optionIndex].isCorrect);
+
+      state.answersMap[questionId] = {
+        selectedIndex: optionIndex,
+        isCorrect: nowCorrect
+      };
+
+      renderAll();
+
+      if (nowCorrect && !wasAlreadyCorrect) {
+        showToast("💎", "+20 Permata Nanas masuk ke peti mahkota!");
+      } else if (!nowCorrect) {
+        showToast("📖", "Simak penjelasan singkat di bawah soal agar makin paham.");
+      }
+    }
+
+    /**
+     * Berpindah ke soal sebelumnya atau berikutnya
+     */
+    function navigateQuestion(delta) {
+      const list = getFilteredQuestions();
+      const target = state.currentIndex + delta;
+      if (target >= 0 && target < list.length) {
+        state.currentIndex = target;
+        renderCurrentQuestion();
+        renderQuestionNavigator();
+      }
+    }
+
+    /**
+     * Melompat langsung ke nomor soal tertentu pada navigator
+     */
+    function jumpToIndex(idx) {
+      const list = getFilteredQuestions();
+      if (idx >= 0 && idx < list.length) {
+        state.currentIndex = idx;
+        closeSummaryScreen();
+        renderCurrentQuestion();
+        renderQuestionNavigator();
+      }
+    }
+
+    /**
+     * Merender navigator lompat soal
+     */
+    function renderQuestionNavigator() {
+      const list = getFilteredQuestions();
+      const container = document.getElementById("question-navigator");
+      document.getElementById("nav-count-info").textContent = `${list.length} Soal`;
+      container.innerHTML = "";
+
+      list.forEach((q, idx) => {
+        const ans = state.answersMap[q.id];
+        const isCurrent = idx === state.currentIndex;
+
+        let btnClass = "bg-amber-50 hover:bg-amber-100 text-amber-950 border-amber-200";
+        if (ans && ans.isCorrect) {
+          btnClass = "bg-emerald-500 hover:bg-emerald-600 text-white border-emerald-600";
+        } else if (ans && !ans.isCorrect) {
+          btnClass = "bg-rose-500 hover:bg-rose-600 text-white border-rose-600";
+        }
+
+        const ringClass = isCurrent ? "ring-2 ring-amber-500 ring-offset-2 scale-105 font-extrabold" : "font-bold";
+
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = `h-9 rounded-xl border text-xs transition flex items-center justify-center cursor-pointer ${btnClass} ${ringClass}`;
+        btn.textContent = String(idx + 1);
+        btn.title = `Soal ${idx + 1} (${q.category})`;
+        btn.addEventListener("click", () => jumpToIndex(idx));
+        container.appendChild(btn);
+      });
+    }
+
+    /**
+     * Merender ringkasan 4 bidang seni di sidebar
+     */
+    function renderSidebarCategoryStats(stats) {
+      const container = document.getElementById("sidebar-category-stats");
+      container.innerHTML = "";
+
+      for (const [catName, data] of Object.entries(stats.byCategory)) {
+        const meta = CATEGORY_META[catName];
+        const pct = data.total > 0 ? Math.round((data.answered / data.total) * 100) : 0;
+
+        const row = document.createElement("div");
+        row.className = "p-2.5 rounded-2xl bg-amber-50/70 border border-amber-200/80";
+        row.innerHTML = `
+          <div class="flex items-center justify-between text-xs font-bold text-slate-800 mb-1">
+            <span>${meta.icon} ${catName}</span>
+            <span class="text-emerald-700">${data.correct}/${data.total} Benar</span>
+          </div>
+          <div class="w-full h-2 bg-amber-100 rounded-full overflow-hidden">
+            <div class="h-full ${meta.barClass} rounded-full transition-all duration-300" style="width: ${pct}%;"></div>
+          </div>
+          <div class="flex justify-between text-[11px] text-slate-500 mt-1">
+            <span>Terjawab: ${data.answered}/${data.total}</span>
+            <span>${pct}%</span>
+          </div>
+        `;
+        container.appendChild(row);
+      }
+    }
+
+    /**
+     * Membuka layar rekap hasil akhir ujian
+     */
+    function openSummaryScreen() {
+      const stats = computeStats();
+      document.getElementById("quiz-view").classList.add("hidden");
+      const summaryEl = document.getElementById("summary-view");
+      summaryEl.classList.remove("hidden");
+
+      document.getElementById("summary-score").textContent = `${stats.scoreOutOf100}`;
+      document.getElementById("summary-accuracy").textContent =
+        `${stats.correctCount} dari ${stats.totalQuestions} soal terjawab benar`;
+      document.getElementById("summary-gems").textContent = `💎 ${stats.gems}`;
+      document.getElementById("summary-answered").textContent =
+        `${stats.answeredCount} / ${stats.totalQuestions}`;
+
+      // Gelar petualangan Kerajaan Nanas berdasarkan nilai
+      const rankTitle = document.getElementById("summary-rank-title");
+      const rankDesc = document.getElementById("summary-rank-desc");
+      if (stats.scoreOutOf100 >= 85) {
+        rankTitle.textContent = "Mahaguru Penjaga Mahkota Nanas!";
+        rankDesc.textContent = "Luar biasa! Pemahaman Seni dan Budaya Kelas 4 SD milikmu sangat matang. Mahkota Kerajaan Nanas bersinar terang!";
+      } else if (stats.scoreOutOf100 >= 65) {
+        rankTitle.textContent = "Ksatria Istana Nanas!";
+        rankDesc.textContent = "Bagus sekali! Kamu telah mengumpulkan banyak Permata Nanas dan memahami sebagian besar materi seni dan budaya.";
+      } else {
+        rankTitle.textContent = "Penjelajah Muda Kerajaan Nanas!";
+        rankDesc.textContent = "Langkah awal yang baik! Periksa kembali penjelasan tiap soal atau ulangi kuis untuk menambah Permata Nanas.";
+      }
+
+      // Rincian 4 bidang seni
+      const breakdownEl = document.getElementById("summary-breakdown");
+      breakdownEl.innerHTML = "";
+
+      for (const [catName, data] of Object.entries(stats.byCategory)) {
+        const meta = CATEGORY_META[catName];
+        const catScore = data.total > 0 ? Math.round((data.correct / data.total) * 100) : 0;
+        const card = document.createElement("div");
+        card.className = "rounded-2xl border-2 border-amber-200 bg-amber-50/60 p-4";
+        card.innerHTML = `
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-display font-bold text-base text-amber-950">${meta.icon} ${catName}</span>
+            <span class="text-xs font-extrabold px-2 py-0.5 rounded-full bg-white border border-amber-300 text-amber-900">${catScore}%</span>
+          </div>
+          <div class="text-xs sm:text-sm font-semibold text-slate-700">
+            Benar: <span class="text-emerald-700 font-bold">${data.correct}</span> / ${data.total} soal
+          </div>
+          <div class="text-xs text-slate-500 mt-0.5">
+            Permata didapat: <span class="font-bold text-amber-700">${data.correct * POINTS_PER_CORRECT} 💎</span>
+          </div>
+        `;
+        breakdownEl.appendChild(card);
+      }
+
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    /**
+     * Menutup layar rekap dan kembali ke tampilan kuis
+     */
+    function closeSummaryScreen() {
+      document.getElementById("summary-view").classList.add("hidden");
+      document.getElementById("quiz-view").classList.remove("hidden");
+    }
+
+    /**
+     * Menampilkan notifikasi toast ramah di pojok kanan bawah
+     */
+    let toastTimeout = null;
+    function showToast(icon, message) {
+      const banner = document.getElementById("toast-banner");
+      document.getElementById("toast-icon").textContent = icon;
+      document.getElementById("toast-text").textContent = message;
+      banner.classList.remove("hidden");
+      banner.classList.add("flex");
+
+      if (toastTimeout) clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        banner.classList.add("hidden");
+        banner.classList.remove("flex");
+      }, 2800);
+    }
+
+    /**
+     * Escape karakter HTML agar aman saat dirender
+     */
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+    }
+
+    // Mulai aplikasi saat halaman dimuat
+    window.addEventListener("DOMContentLoaded", () => {
+      initializeQuiz(true);
+    });
+  </script>
+</body>
+</html>
